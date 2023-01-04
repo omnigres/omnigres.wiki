@@ -4,7 +4,7 @@ This wiki page serves as a shared place for libraries that may/will be useful fo
 
 ## [STC](https://github.com/tylov/STC)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 A modern, user friendly, generic, type-safe and fast C99 container library: String, Vector, Sorted and Unordered Map and Set, Deque, Forward List, Smart Pointers, Bitset and Random
 
@@ -19,13 +19,13 @@ C library for writing fast and safe C code, faster. It provides string, vector, 
 
 ## [cwalk](https://github.com/likle/cwalk)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
 
 ## [cpath](https://github.com/BraedonWooding/cpath) 
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 A simple and nice looking cross platform C FileSystem.
 
@@ -35,7 +35,7 @@ A simple and nice looking cross platform C FileSystem.
 
 ## [h2o](https://github.com/h2o/h2o/)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 
 H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server
