@@ -23,6 +23,8 @@ C library for writing fast and safe C code, faster. It provides string, vector, 
 
 Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
 
+*Notes: does not allocate*
+
 ## [cpath](https://github.com/BraedonWooding/cpath) 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
