@@ -2,6 +2,13 @@ This wiki page serves as a shared place for libraries that may/will be useful fo
 
 # Containers
 
+## [STC](https://github.com/tylov/STC)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+A modern, user friendly, generic, type-safe and fast C99 container library: String, Vector, Sorted and Unordered Map and Set, Deque, Forward List, Smart Pointers, Bitset and Random
+
+
 ## [libsrt](https://github.com/faragon/libsrt) 
 
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
