@@ -1,4 +1,4 @@
-This wiki page serves as a shared place for libraries that may/will be useful for building Omnigres.
+This wiki page is a shared place for libraries that may/will be useful for building Omnigres.
 
 # Containers
 
@@ -33,11 +33,16 @@ A simple and nice looking cross platform C FileSystem.
 
 *Notes: no updates since 2019*
 
-# Web servers
+# Web
 
 ## [h2o](https://github.com/h2o/h2o/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
-
 H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server
+
+## [lexbor](https://github.com/lexbor/lexbor)
+
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+HTML parser (and more)
