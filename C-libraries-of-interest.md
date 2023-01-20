@@ -46,3 +46,10 @@ H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 HTML parser (and more)
+
+## [gumbo-parser](https://github.com/google/gumbo-parser)
+
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+
+HTML parser. Haven't been updated since 2016 and ([allegedly](https://github.com/google/gumbo-parser/issues/427)) doesn't compile on aarch64 macOS
