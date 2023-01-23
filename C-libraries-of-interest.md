@@ -53,3 +53,13 @@ HTML parser (and more)
 
 
 HTML parser. Haven't been updated since 2016 and ([allegedly](https://github.com/google/gumbo-parser/issues/427)) doesn't compile on aarch64 macOS
+
+## [uriparser](https://github.com/uriparser/uriparser)
+
+[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
+
+uriparser is a strictly [RFC 3986](http://tools.ietf.org/html/rfc3986) compliant URI parsing and handling library written in C89 ("ANSI C"). uriparser is cross-platform, fast, supports both char and wchar_t
+
+*Notes:*
+
+* Support query string parsing.
