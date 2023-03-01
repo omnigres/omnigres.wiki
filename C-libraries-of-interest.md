@@ -63,3 +63,11 @@ uriparser is a strictly [RFC 3986](http://tools.ietf.org/html/rfc3986) compliant
 *Notes:*
 
 * Support query string parsing.
+
+# Dynamic Libraries (Shared Objects)
+
+## [LIEF](https://lief-project.github.io/)
+
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+The purpose of this project is to provide a cross platform library which can parse, modify and abstract ELF, PE and MachO formats.
