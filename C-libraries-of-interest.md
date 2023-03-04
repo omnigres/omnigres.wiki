@@ -75,3 +75,11 @@ The purpose of this project is to provide a cross platform library which can par
 *Notes:*
 
 * C API is limited.
+
+# Messaging
+
+## [nanomsg-nng](https://github.com/nanomsg/nng)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+A lightweight, broker-less library, offering a simple API to solve common recurring messaging problems, such as publish/subscribe, RPC-style request/reply, or service discovery. 
