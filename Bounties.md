@@ -2,9 +2,9 @@
 
 Our bounty program is designed to facilitate the broad and diverse **involvement of contributors** while financially **rewarding** them. It's also a great way to build a relationship with the team at Omnigres **if you'd like to become a full-time team member**. 
 
-You can find currently **outstanding bounties** on our [issue tracker](https://github.com/omnigres/omnigres/labels/bounty). 
-
 ### The process
+
+You can find currently **outstanding bounties** on our [issue tracker](https://github.com/omnigres/omnigres/labels/bounty). 
 
 To **claim an unclaimed bounty**, comment on an issue requesting an assignment. If it takes too long to complete the bounty after the assignment, we'll reach out, and if it still needs to be completed, we'll release the claim.
 
