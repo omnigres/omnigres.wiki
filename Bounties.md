@@ -8,7 +8,7 @@ You can find currently **outstanding bounties** on our [issue tracker](https://g
 
 To **claim an unclaimed bounty**, comment on an issue requesting an assignment. If it takes too long to complete the bounty after the assignment, we'll reach out, and if it still needs to be completed, we'll release the claim.
 
-Once completed, please send a PR. {lease follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern.
+Once completed, please send a PR. Please follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern.
 
 ### Acceptance and payments
 
