@@ -4,7 +4,7 @@ Our bounty program is designed to facilitate the broad and diverse **involvement
 
 You can find currently **outstanding bounties** on our [issue tracker](https://github.com/omnigres/omnigres/labels/bounty). 
 
-#### The process
+### The process
 
 To **claim an unclaimed bounty**, comment on an issue requesting an assignment. If it takes too long to complete the bounty after the assignment, we'll reach out, and if it still needs to be completed, we'll release the claim.
 
