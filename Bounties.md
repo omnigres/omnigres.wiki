@@ -8,9 +8,11 @@ You can find currently **outstanding bounties** on our [issue tracker](https://g
 
 To **claim an unclaimed bounty**, comment on an issue requesting an assignment. If it takes too long to complete the bounty after the assignment, we'll reach out, and if it still needs to be completed, we'll release the claim.
 
+Once completed, please send a PR. {lease follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern.
+
 ### Acceptance and payments
 
-All bounties will be paid out at Omnigres maintainers' discretion. Code must be well-organized, maintainable and without serious defects or kludges. It is crucial to capture your train of thoughts in your commit messages (please follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern) so that we can better understand them.
+All bounties will be paid out at Omnigres maintainers' discretion. Code must be well-organized, maintainable and without serious defects or kludges. It is crucial to capture your train of thought in your commit messages so that we can better understand them.
 
 Bounties will be paid via acceptable methods (bank transfer, PayPal, etc.). Please get in touch with us at contact@omnigres.com if you are not sure about the payment methods available to you.
 
