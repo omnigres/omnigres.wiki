@@ -20,11 +20,11 @@ All contributions are expressly licensed under the terms of the Apache Public Li
 
 | Amount | Commitment                                                  |               
 |-------:|-------------------------------------------------------------|
-| $100   | This is perhaps a few line change and is under 1 hour or so |
-| $250   | Couple of hours, maybe up to a day                          |
-| $500   | A few days of work                                          |
-| $1000  | A more substantial undertaking, can be up to a week-long    |
-| $1000+ | A significant undertaking, likely more than a week first    |   
+| [$100](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%24100+label%3Abounty)   | This is perhaps a few line change and is under 1 hour or so |
+| [$250](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%24250+label%3Abounty)   | Couple of hours, maybe up to a day                          |
+| [$500](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%24500+label%3Abounty)   | A few days of work                                          |
+| [$1000](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000+label%3Abounty)  | A more substantial undertaking, can be up to a week-long    |
+| [$1000+](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000%2b+label%3Abounty) | A significant undertaking, likely more than a week first    |   
 
 Bounty issues may be bumped up or down the chart. If a bounty is already claimed 
 
