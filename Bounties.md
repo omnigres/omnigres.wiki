@@ -1,2 +1,37 @@
 # Bounties
 
+Our bounty program is designed to facilitate the broad and diverse **involvement of contributors** while financially **rewarding** them. It's also a great way to build a relationship with the team at Omnigres **if you'd like to become a full-time team member**. 
+
+You can find currently **outstanding bounties** on our [issue tracker](https://github.com/omnigres/omnigres/labels/bounty). 
+
+To **claim an unclaimed bounty**, comment on an issue requesting an assignment. If it takes too long to complete the bounty after the assignment, we'll reach out, and if it still needs to be completed, we'll release the claim.
+
+### Acceptance and payments
+
+All bounties will be paid out at Omnigres maintainers' discretion. Code must be well-organized, maintainable and without serious defects or kludges. It is crucial to capture your train of thoughts in your commit messages (please follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern) so that we can better understand them.
+
+Bounties will be paid via acceptable methods (bank transfer, PayPal, etc.). Please get in touch with us at contact@omnigres.com if you are not sure about the payment methods available to you.
+
+### License
+
+All contributions are expressly licensed under the terms of the Apache Public License 2.0
+
+## Size chart
+
+| Amount | Commitment                                                  |               
+|-------:|-------------------------------------------------------------|
+| $100   | This is perhaps a few line change and is under 1 hour or so |
+| $250   | Couple of hours, maybe up to a day                          |
+| $500   | A few days of work                                          |
+| $1000  | A more substantial undertaking, can be up to a week-long    |
+| $1000+ | A significant undertaking, likely more than a week first    |   
+
+Bounty issues may be bumped up or down the chart. If a bounty is already claimed 
+
+## Questions?
+
+Join our [Discord](https://discord.omnigr.es) and ask!
+
+---
+
+* Terms of the program may change without advance notice.
