@@ -30,7 +30,7 @@ All contributions are expressly licensed under the terms of the Apache Public Li
 | [$1000](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000+label%3Abounty)  | A more substantial undertaking, can be up to a week-long    |
 | [$1000+](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000%2b+label%3Abounty) | A significant undertaking, likely more than a week first    |   
 
-Bounty issues may be bumped up or down the chart. If a bounty is already claimed 
+Bounty issues may be bumped up or down the chart. 
 
 ## Questions?
 
