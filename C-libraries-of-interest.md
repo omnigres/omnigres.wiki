@@ -2,7 +2,7 @@ This wiki page is a shared place for libraries that may/will be useful for build
 
 # Containers
 
-## [STC](https://github.com/tylov/STC)
+## [STC](https://github.com/stclib/STC)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
@@ -14,6 +14,20 @@ A modern, user friendly, generic, type-safe and fast C99 container library: Stri
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
 
 C library for writing fast and safe C code, faster. It provides string, vector, bit set, set, map, hash set, and hash map handling. Suitable for soft and hard real-time. Allows both heap and stack allocation.
+
+## [Verstable](https://github.com/JacksonAllan/Verstable)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+Verstable is a versatile generic hash table intended to bring the speed and memory efficiency of state-of-the-art C++ hash tables such as [Abseil/Swiss](https://abseil.io/about/design/swisstables), [Boost](https://bannalia.blogspot.com/2022/11/inside-boostunorderedflatmap.html), and [Bytell](https://probablydance.com/2018/05/28/a-new-fast-hash-table-in-response-to-googles-new-fast-hash-table/) to C.
+
+## [CC](https://github.com/JacksonAllan/CC)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+Convenient Containers (CC) is a small, usability-oriented generic container library for C that provides vectors, doubly linked lists, unordered maps, and unordered sets.
+
+**Note**: It requires C23, or C11 and compiler support for typeof, or C++11. This buys it a much simpler API than that of template-based libraries (which require pre-declaration)
 
 # Filesystem
 
