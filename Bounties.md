@@ -14,7 +14,7 @@ Once completed, please send a PR. Please follow our [Problem/Solution commit mes
 
 All bounties will be paid out at Omnigres maintainers' discretion. Code must be well-organized, maintainable and without serious defects or kludges. It is crucial to capture your train of thought in your commit messages so that we can better understand them.
 
-Bounties will be paid via Wise.com. Please contact us at contact@omnigres.com if you are unsure about the availability of this payment method.
+Bounties will be paid via Wise.com at the end of every month. Please contact us at contact@omnigres.com if you are unsure about the availability of this payment method.
 
 ### Exclusions
 
