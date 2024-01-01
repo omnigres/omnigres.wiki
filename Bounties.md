@@ -43,3 +43,15 @@ Join our [Discord](https://discord.omnigr.es) and ask!
 ---
 
 * Terms of the program may change without advance notice.
+
+---
+
+# Wise.com Instructions
+
+Please establish an account on Wise.com to receive payouts using your email address. You should also enable recipient discovery as documented in the screenshot below.
+
+![Wise Recipient](https://github.com/omnigres/omnigres/assets/452/a4629041-95ca-4f6f-9324-8a44518c8d17)
+
+
+
+
