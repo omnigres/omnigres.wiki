@@ -29,6 +29,12 @@ Convenient Containers (CC) is a small, usability-oriented generic container libr
 
 **Note**: It requires C23, or C11 and compiler support for typeof, or C++11. This buys it a much simpler API than that of template-based libraries (which require pre-declaration)
 
+## [M*LIB](https://github.com/P-p-H-d/mlib)
+
+[![License](https://img.shields.io/badge/License-BSD_2--Clause-blue.svg)](https://opensource.org/licenses/BSD-2-Clause)
+
+M*LIB (M star lib) is a C library enabling to define and to use generic and type safe container in C, aka handling generic [containers](https://en.wikipedia.org/wiki/Container_%28abstract_data_type%29) in in pure C language.
+
 # Filesystem
 
 ## [cwalk](https://github.com/likle/cwalk)
