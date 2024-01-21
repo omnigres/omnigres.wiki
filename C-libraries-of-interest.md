@@ -109,3 +109,11 @@ A lightweight, broker-less library, offering a simple API to solve common recurr
 ## [wuffs](https://github.com/google/wuffs)
 
 Wuffs is a memory-safe programming language (and a standard library written in that language) for Wrangling Untrusted File Formats Safely. Wrangling includes parsing, decoding and encoding. Example file formats include images, audio, video, fonts and compressed archives.
+
+# Memory Allocator
+
+## [Heap Layers](https://github.com/emeryberger/Heap-Layers)
+
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+Heap Layers provides a flexible infrastructure for composing high-performance memory allocators out of C++ layers. Heap Layers makes it easy to write high-quality custom and general-purpose memory allocators. Heap Layers has been used successfully to build a number of high-performance allocators, including [Hoard](http://www.hoard.org/) and [DieHard](http://www.diehard-software.org/).
