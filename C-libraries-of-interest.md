@@ -117,3 +117,11 @@ Wuffs is a memory-safe programming language (and a standard library written in t
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Heap Layers provides a flexible infrastructure for composing high-performance memory allocators out of C++ layers. Heap Layers makes it easy to write high-quality custom and general-purpose memory allocators. Heap Layers has been used successfully to build a number of high-performance allocators, including [Hoard](http://www.hoard.org/) and [DieHard](http://www.diehard-software.org/).
+
+## [KanameShiki](https://github.com/EmuraDaisuke/MemoryAllocator.KanameShiki)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+Kaname-Shiki is a lightweight and fast memory allocator.
+
+_Notes: revolver atomic is interesting_
