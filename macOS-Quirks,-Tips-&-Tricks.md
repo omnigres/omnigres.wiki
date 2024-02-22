@@ -21,3 +21,12 @@ Symptom: `initdb` error:
 for n in `ipcs -b -m | egrep ^m | awk '{ print $2; }'`; do ipcrm -m $n; done # bash
 for n in (ipcs -b -m | egrep ^m | awk '{ print $2; }'); ipcrm -m $n; end # fish
 ```
+
+# Connnecting to Omnigres launched Postgres instance
+
+```shell
+psql -h $SOCKETFILE_DIR -p $PORT_LISTEN_PORT -d $database
+eg:
+[16:00:50] username:~ $ psql -h /var/folders/rv/hqtkmm7d2015j6w1_s06f0500000gn/T/tmp.UWXgKsX9 -p 13911 -d omni_cache
+```
+
