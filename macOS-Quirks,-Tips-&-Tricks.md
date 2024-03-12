@@ -7,6 +7,8 @@ Besides setting `ulimit -c unlimited`, you may need to give binaries (like `post
 codesign -s - -f --entitlements tmp.entitlements ../.pg/Darwin/15.2/build/bin/*
 ```
 
+A [quick summary](https://nasa.github.io/trick/howto_guides/How-to-dump-core-file-on-MacOS.html) on how to enable it on MacOS 
+
 # Runinng out of shared memory
 
 Symptom: `initdb` error:
