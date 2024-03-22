@@ -32,7 +32,7 @@ All contributions are expressly licensed under the terms of the Apache Public Li
 | [$250](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%24250+label%3Abounty)   | Couple of hours, maybe up to a day                          |
 | [$500](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%24500+label%3Abounty)   | A few days of work                                          |
 | [$1000](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000+label%3Abounty)  | A more substantial undertaking, can be up to a week-long    |
-| [$1000+](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000%2b+label%3Abounty) | A significant undertaking, likely more than a week first    |   
+| [$1000+](https://github.com/omnigres/omnigres/issues?q=is%3Aopen+label%3A%241000%2b+label%3Abounty) | A significant undertaking, likely more than a week.    |   
 
 Bounty issues may be bumped up or down the size chart. If you believe a particular bounty is sized incorrectly, let us know!
 
