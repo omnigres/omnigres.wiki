@@ -10,6 +10,10 @@ To **claim an unclaimed bounty**, comment on an issue requesting an assignment. 
 
 Once completed, please send a PR. Please follow our [Problem/Solution commit message](https://yrashk.com/blog/2017/09/04/solving-problems-one-commit-at-a-time/) pattern.
 
+### Use of LLMs (ChatGPT, etc.)
+
+It is acceptable to use LLMs to assist with certain parts of the work (with **necessary caution**, as LLMs _can be inaccurate_). However, solutions that heavily rely on LLM-generated content without proper, thoughtful review create additional burdens for maintainers and are not acceptable. This lack of diligence makes it harder to ensure quality, troubleshoot issues, and maintain the integrity of the project, and will be considered an abuse of the program.
+
 ### Acceptance and payments
 
 All bounties will be paid out at Omnigres maintainers' discretion. Code must be well-organized, maintainable and without serious defects or kludges. It is crucial to capture your train of thought in your commit messages so that we can better understand them.
