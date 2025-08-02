@@ -9,3 +9,4 @@
 * Markdown parser -> HTML or even full AST (see HTML above)
 * Related data bundles (YAML, JSON, CSV)
 * VFS through "directory views" instead of list()/read()/write()? We have to mount them. No more passing of VFS instances.
+* Signals
