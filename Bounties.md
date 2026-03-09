@@ -1,3 +1,7 @@
+# We are no longer taking bounties
+
+The bounty program is closed. Text below is for historical reference only.
+
 # Bounties
 
 Our bounty program is designed to facilitate the broad and diverse **involvement of contributors** while financially **rewarding** them. It's also a great way to build a relationship with the team at Omnigres **if you'd like to become a full-time team member**. 
